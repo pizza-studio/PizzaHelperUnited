@@ -18,7 +18,7 @@ $EOF.
 - 修復了聖遺物評分系統在評估副詞條時會忽略「擊破特攻（BreakDamageAddedRatio）」與「元素充能效率（SPRatioBase）」的故障。`BreakDamageAddedRatio` 僅影響到《星穹鐵道》的角色面板聖遺物評分；`SPRatioBase` 則同時影響到《原神》與《星穹鐵道》的角色面板聖遺物評分。
 - 修復了以下角色的聖遺物評分模型：愛諾、恰斯卡、茜特菈莉、鴿倫比娜、塔利雅、杜林、愛可菲、優菈、菲林斯、菲米尼、伊安珊、伊法、葉洛亞、伊涅珐、雅訶達、卡齊娜、藍硯、菈烏瑪、瑪薇卡、夢見月瑞希、穆阿拉妮、奈芙爾、歐洛倫、希格雯、絲柯克、瓦雷莎、法爾伽、希洛寧、辛焱、茲白、奇偶、雷電將軍。
 
-(現階段暫停提供 macCatalyst 版本，以減輕 App Store 審委會的審核工作量。這導致該 App 目前無法支援 Intel Mac 機種，因為只有 Apple Silicon Mac 可以直接運行 iPad 應用。上文中討論到的與 macOS 有關的內容更新均指该 App 的 iPadOS 版本在 macOS 系統下的行為。)
+(現階段暫停提供 macCatalyst 版本，以減輕 App Store 審委會的審核工作量。這導致該 App 目前無法支援 Intel Mac 機種，因為只有 Apple Silicon Mac 可以直接運行 iPad 應用。上文中討論到的與 macOS 有關的內容更新均指該 App 的 iPadOS 版本在 macOS 系統下的行為。)
 
 $EOF.
 

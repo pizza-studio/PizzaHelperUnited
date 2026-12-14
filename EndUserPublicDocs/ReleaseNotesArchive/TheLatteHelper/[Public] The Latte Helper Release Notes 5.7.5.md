@@ -18,7 +18,7 @@ $EOF.
 - 本次更新增強了對 iOS 26.0 / macOS 26.0 早期測試版系統的相容性。同時，我們新增了一項系統檢測功能：當軟件檢測到您正在使用已過期的早期非成熟測試版系統時，會主動提示您升級至最新的正式版系統，以確保您能獲得最穩定、安全的應用體驗。截至本更新送審時的最新的 OS 26 正式版是 iOS 26.3 / macOS 26.3。
 - 繼續對 UI 在 Liquid Glass 模式下的設計做了少許打磨。
 
-(現階段暫停提供 macCatalyst 版本，以減輕 App Store 審委會的審核工作量。這導致該 App 目前無法支援 Intel Mac 機種，因為只有 Apple Silicon Mac 可以直接運行 iPad 應用。上文中討論到的與 macOS 有關的內容更新均指该 App 的 iPadOS 版本在 macOS 系統下的行為。)
+(現階段暫停提供 macCatalyst 版本，以減輕 App Store 審委會的審核工作量。這導致該 App 目前無法支援 Intel Mac 機種，因為只有 Apple Silicon Mac 可以直接運行 iPad 應用。上文中討論到的與 macOS 有關的內容更新均指該 App 的 iPadOS 版本在 macOS 系統下的行為。)
 
 $EOF.
 

@@ -12,7 +12,7 @@ $EOF.
 
 - 新增對《星穹鐵道》v4.1 的新角色（不死途）與新武器、新聖遺物的支援。
 
-(現階段暫停提供 macCatalyst 版本，以減輕 App Store 審委會的審核工作量。這導致該 App 目前無法支援 Intel Mac 機種，因為只有 Apple Silicon Mac 可以直接運行 iPad 應用。上文中討論到的與 macOS 有關的內容更新均指该 App 的 iPadOS 版本在 macOS 系統下的行為。)
+(現階段暫停提供 macCatalyst 版本，以減輕 App Store 審委會的審核工作量。這導致該 App 目前無法支援 Intel Mac 機種，因為只有 Apple Silicon Mac 可以直接運行 iPad 應用。上文中討論到的與 macOS 有關的內容更新均指該 App 的 iPadOS 版本在 macOS 系統下的行為。)
 
 $EOF.
 

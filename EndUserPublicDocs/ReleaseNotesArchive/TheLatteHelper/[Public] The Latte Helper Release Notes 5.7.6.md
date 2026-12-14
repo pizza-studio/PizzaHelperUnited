@@ -28,7 +28,7 @@ $EOF.
 - 針對使用者壁紙管理器優化了對圖片素材的剪裁操作體驗。
 - 為解決 iOS 26 之前版本的潛在設計缺陷（會在手指按住不放時無限執行重載動作），已針對 iOS 26 之前的系統停用 `.refreshable`。受影響的檢視（今日頁籤和詳情頁籤）仍在工具列中提供專用的重新載入按鈕。
 
-(現階段暫停提供 macCatalyst 版本，以減輕 App Store 審委會的審核工作量。這導致該 App 目前無法支援 Intel Mac 機種，因為只有 Apple Silicon Mac 可以直接運行 iPad 應用。上文中討論到的與 macOS 有關的內容更新均指该 App 的 iPadOS 版本在 macOS 系統下的行為。)
+(現階段暫停提供 macCatalyst 版本，以減輕 App Store 審委會的審核工作量。這導致該 App 目前無法支援 Intel Mac 機種，因為只有 Apple Silicon Mac 可以直接運行 iPad 應用。上文中討論到的與 macOS 有關的內容更新均指該 App 的 iPadOS 版本在 macOS 系統下的行為。)
 
 $EOF.
 

@@ -24,7 +24,7 @@ $EOF.
 - 修復了與本機帳號有關的 SwiftData 初期化失敗的自糾過程有關的自糾失敗故障。
 - 將 Alamofire 組件升級到 v5.11.1，其中包含一項關鍵修復：解決了一個罕見的邏輯競態問題，該問題會導致相同的回應序列化器同時執行多次，從而多次調用完成回調，在包裝 continuation 時引發崩潰。
 
-(現階段暫停提供 macCatalyst 版本，以減輕 App Store 審委會的審核工作量。這導致該 App 目前無法支援 Intel Mac 機種，因為只有 Apple Silicon Mac 可以直接運行 iPad 應用。上文中討論到的與 macOS 有關的內容更新均指该 App 的 iPadOS 版本在 macOS 系統下的行為。)
+(現階段暫停提供 macCatalyst 版本，以減輕 App Store 審委會的審核工作量。這導致該 App 目前無法支援 Intel Mac 機種，因為只有 Apple Silicon Mac 可以直接運行 iPad 應用。上文中討論到的與 macOS 有關的內容更新均指該 App 的 iPadOS 版本在 macOS 系統下的行為。)
 
 $EOF.
 

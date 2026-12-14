@@ -30,7 +30,7 @@ $EOF.
 
 注意：使用者拿尚未發行過正式版的年度大版本更新的測試版系統來運行的情形不受敝團隊所支援。Apple 研發者會員授權合約限制我們在對 App Store 張貼的版本更新日誌當中提及與這類操作系統有關的情形細節（特別是與系統 API 有關的年度行為變化）。我們只能說這種情形可能會導致任何形式的資料丟失與軟體可用性問題。
 
-(敝軟體不再在 App Store 提供 macCatalyst 版本，以減輕 App Store 審委會的審核工作量。這也導致該 App 無法繼續支援 Intel Mac 機種，因為只有 Apple Silicon Mac 可以直接運行 iPad 應用。上文中討論到的與 macOS 有關的內容更新均指该 App 的 iPadOS 版本在 macOS 系統下的行為。敝軟體以 SwiftUI 技術製作，而 SwiftUI 在 Apple Silicon 電腦上往往能得到更良好的效能體驗。)
+(敝軟體不再在 App Store 提供 macCatalyst 版本，以減輕 App Store 審委會的審核工作量。這也導致該 App 無法繼續支援 Intel Mac 機種，因為只有 Apple Silicon Mac 可以直接運行 iPad 應用。上文中討論到的與 macOS 有關的內容更新均指該 App 的 iPadOS 版本在 macOS 系統下的行為。敝軟體以 SwiftUI 技術製作，而 SwiftUI 在 Apple Silicon 電腦上往往能得到更良好的效能體驗。)
 
 $EOF.
 
