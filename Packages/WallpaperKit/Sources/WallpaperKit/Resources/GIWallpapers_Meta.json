@@ -1633,5 +1633,22 @@
     "game" : "GI",
     "id" : "210303",
     "officialFileNameStem" : "UI_NameCardPic_Bp54_P"
+  },
+  {
+    "bindedCharID" : "10000149",
+    "game" : "GI",
+    "id" : "210304",
+    "officialFileNameStem" : "UI_NameCardPic_Anastasya_P"
+  },
+  {
+    "bindedCharID" : "10000147",
+    "game" : "GI",
+    "id" : "210305",
+    "officialFileNameStem" : "UI_NameCardPic_Danica_P"
+  },
+  {
+    "game" : "GI",
+    "id" : "210306",
+    "officialFileNameStem" : "UI_NameCardPic_Bp55_P"
   }
 ]

@@ -297,7 +297,10 @@
     "210300" : "Valeriy – Dienstgrad",
     "210301" : "Snezhnaya – Schneeflügel",
     "210302" : "Errungenschaften – Stille",
-    "210303" : "Erlebnispass – Heiligkeit"
+    "210303" : "Erlebnispass – Heiligkeit",
+    "210304" : "Anastasya – Wunder",
+    "210305" : "Danica – Ankerplatz",
+    "210306" : "Erlebnispass – Vermächtnis"
   },
   "en" : {
     "210001" : "Genshin Impact: A New World",
@@ -597,7 +600,10 @@
     "210300" : "Valeriy: Rank",
     "210301" : "Snezhnaya: Snow Wings",
     "210302" : "Achievement: Stillness",
-    "210303" : "Travel Notes: Sacred Spirit"
+    "210303" : "Travel Notes: Sacred Spirit",
+    "210304" : "Anastasya: Miracle",
+    "210305" : "Danica: Haven",
+    "210306" : "Travel Notes: Bequeathed Bounty"
   },
   "es" : {
     "210001" : "Genshin Impact - Un nuevo mundo",
@@ -897,7 +903,10 @@
     "210300" : "Valeri - Rango militar",
     "210301" : "Snezhnaya - Ala de nieve",
     "210302" : "Logro - Serenidad",
-    "210303" : "PB - Espíritu sagrado"
+    "210303" : "PB - Espíritu sagrado",
+    "210304" : "Anastasia - Milagro",
+    "210305" : "Dánica - Refugio",
+    "210306" : "PB - Obsequios legados"
   },
   "fr" : {
     "210001" : "Genshin Impact - Un monde nouveau",
@@ -1197,7 +1206,10 @@
     "210300" : "Valeriy - Grade",
     "210301" : "Snezhnaya - Ailes de neige",
     "210302" : "Succès - Sérénité",
-    "210303" : "PB - Esprit sacré"
+    "210303" : "PB - Esprit sacré",
+    "210304" : "Anastasya - Miracle",
+    "210305" : "Danica - Refuge",
+    "210306" : "PB - Héritage"
   },
   "id" : {
     "210001" : "Genshin Impact: Dunia Baru",
@@ -1497,7 +1509,10 @@
     "210300" : "Valeriy: Rank",
     "210301" : "Snezhnaya: Sayap Salju",
     "210302" : "Achievement: Ketenangan",
-    "210303" : "Catatan Perjalanan: Roh Suci"
+    "210303" : "Catatan Perjalanan: Roh Suci",
+    "210304" : "Anastasya: Miracle",
+    "210305" : "Danica: Haven",
+    "210306" : "Catatan Perjalanan: Hadiah yang Berkesan"
   },
   "it" : {
     "210001" : "Genshin Impact: Un mondo nuovo",
@@ -1797,7 +1812,10 @@
     "210300" : "Valeriy: Grado",
     "210301" : "Snezhnaya: Ala di neve",
     "210302" : "Obiettivo: Quiete",
-    "210303" : "Appunti di viaggio: Sacro Spirito"
+    "210303" : "Appunti di viaggio: Sacro Spirito",
+    "210304" : "Anastasya: Miracolo",
+    "210305" : "Danica: Rifugio",
+    "210306" : "Appunti di viaggio: Eredità munifica"
   },
   "ja" : {
     "210001" : "原神·印象",
@@ -2097,7 +2115,10 @@
     "210300" : "バレリー・勲等",
     "210301" : "スネージナヤ・雪の翼",
     "210302" : "アチーブメント・静謐",
-    "210303" : "紀行・聖霊"
+    "210303" : "紀行・聖霊",
+    "210304" : "アナスターシャ・奇跡",
+    "210305" : "ダニカ・停泊",
+    "210306" : "紀行・恵贈"
   },
   "ko" : {
     "210001" : "원신·인상",
@@ -2397,7 +2418,10 @@
     "210300" : "발레리·훈장",
     "210301" : "스네즈나야·눈날개",
     "210302" : "업적·고요",
-    "210303" : "기행·신성"
+    "210303" : "기행·신성",
+    "210304" : "아나스타샤·기적",
+    "210305" : "다니카·정박",
+    "210306" : "기행·유물"
   },
   "pt" : {
     "210001" : "Genshin Impact - Um Novo Mundo",
@@ -2697,7 +2721,10 @@
     "210300" : "Valeriy: Patente",
     "210301" : "Snezhnaya: Asas Nevadas",
     "210302" : "Conquista: Serenidade",
-    "210303" : "Passe de Batalha: Crônicas do Espírito Sagrado"
+    "210303" : "Passe de Batalha: Crônicas do Espírito Sagrado",
+    "210304" : "Anastasya: Milagre",
+    "210305" : "Danica: Refúgio",
+    "210306" : "Passe de Batalha: Presente Duradouro"
   },
   "ru" : {
     "210001" : "Новый мир",
@@ -2996,8 +3023,11 @@
     "210299" : "Шарф",
     "210300" : "Звание",
     "210301" : "Снежные крылья",
-    "210302" : "Достижение: Умиротворение",
-    "210303" : "Боевой пропуск: Священный дух"
+    "210302" : "Умиротворение",
+    "210303" : "Священный дух",
+    "210304" : "Чудо",
+    "210305" : "Пристанище",
+    "210306" : "Наследие"
   },
   "th" : {
     "210001" : "Genshin Impact - ความประทับใจ",
@@ -3297,7 +3327,10 @@
     "210300" : "Valeriy - ยศตำแหน่ง",
     "210301" : "Snezhnaya - ปีกหิมะ",
     "210302" : "ความสำเร็จ - เงียบสงัด",
-    "210303" : "บันทึก - วิญญาณศักดิ์สิทธิ์"
+    "210303" : "บันทึก - วิญญาณศักดิ์สิทธิ์",
+    "210304" : "Anastasya - ปาฏิหาริย์",
+    "210305" : "Danica - พักพิง",
+    "210306" : "บันทึก - ของตกทอด"
   },
   "tr" : {
     "210001" : "Genshin Impact: Yeni Bir Dünya",
@@ -3597,7 +3630,10 @@
     "210300" : "Valeriy: Rütbe",
     "210301" : "Snezhnaya: Kar Kanatları",
     "210302" : "Başarım: Dinginlik",
-    "210303" : "Gezi Notları: Kutsal Ruh"
+    "210303" : "Gezi Notları: Kutsal Ruh",
+    "210304" : "Anastasya: Mucize",
+    "210305" : "Danica: Sığınak",
+    "210306" : "Gezi Notları: Miras Kalan Ödül"
   },
   "vi" : {
     "210001" : "Nguyên Thần - Ấn Tượng",
@@ -3897,7 +3933,10 @@
     "210300" : "Valeriy - Quân Hàm",
     "210301" : "Snezhnaya - Cánh Tuyết",
     "210302" : "Thành Tựu - Tĩnh Lặng",
-    "210303" : "Nhật Ký Hành Trình - Linh Thánh"
+    "210303" : "Nhật Ký Hành Trình - Linh Thánh",
+    "210304" : "Anastasya - Kỳ Tích",
+    "210305" : "Danica - Neo Đậu",
+    "210306" : "Nhật Ký Hành Trình - Để Lại"
   },
   "zh-cn" : {
     "210001" : "原神·印象",
@@ -4197,7 +4236,10 @@
     "210300" : "瓦列里·勋衔",
     "210301" : "至冬·雪翼",
     "210302" : "成就·静谧",
-    "210303" : "纪行·灵圣"
+    "210303" : "纪行·灵圣",
+    "210304" : "安娜丝塔夏·奇迹",
+    "210305" : "达妮卡·栖泊",
+    "210306" : "纪行·留馈"
   },
   "zh-tw" : {
     "210001" : "原神·印象",
@@ -4497,6 +4539,9 @@
     "210300" : "瓦列里·勳銜",
     "210301" : "至冬·雪翼",
     "210302" : "成就·靜謐",
-    "210303" : "紀行·靈聖"
+    "210303" : "紀行·靈聖",
+    "210304" : "安娜絲塔夏·奇蹟",
+    "210305" : "達妮卡·棲泊",
+    "210306" : "紀行·留饋"
   }
 }
